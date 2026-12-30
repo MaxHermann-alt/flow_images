@@ -1,0 +1,576 @@
+{
+"sb": {
+"char": {
+"sets": [
+"a woman railway signal engineer in a hooded hi-vis rain jacket, a headset over the hood and a heavy signal lamp in one gloved hand | flat dusty blue field | hard white lamp light from below catching the hood edge and the lamp | full figure from a low angle; ultra-condensed title solid behind the figure across the top | Title \"GANTRY\", line \"clear the track\" | dusty blue dominant, near-black supporting, safety orange accent on the lamp",
+"a desert mirage oracle in a mask of hammered brass with closed engraved eyes, a veil of fine sand-coloured silk and a tall fan crown of thin brass rays | flat bone cream field | painterly warm low sun from the left with one hard highlight on the brass crown | three-quarter bust; ornate high-contrast serif title at full height behind, thin outline over the veil | Title \"MIRAGE\", line \"what the sand keeps\" | bone cream dominant, umber brown supporting, brass gold accent on the crown",
+"an older man shipyard welder with a lowered dark welding visor, a scorched leather apron and thick gauntlets, a welding torch held at his side | flat signal red field | hard white spark glare from the lower right catching the visor edge and the apron | profile bust; ultra-condensed title in a middle band crossing the visor as thin outline | Title \"RIVET\", line \"built to hold\" | signal red dominant, charcoal supporting, white-hot yellow accent on the torch tip",
+"a forest warden in a tall crown of carved pale birch antlers, a veil of moss-green lace over closed eyes and a long cloak of layered dark wool and fern | flat sage teal field | painterly soft green-gold light from above with one hard highlight on the antler crown | full figure from behind looking back over the shoulder; ultra-condensed title across the middle band, thin outline over the cloak | Title \"WARDEN\", line \"guard the old wood\" | sage teal dominant, near-black supporting, birch cream accent on the antler crown",
+"a woman alpinist in a scuffed helmet, glacier goggles and a down suit, an ice axe in her hand and a coil of rope over her shoulder | flat ochre yellow field | hard white high-altitude sun from the upper left catching the goggles and the axe | full figure stepping up a diagonal; ultra-condensed title in a bottom band solid behind the figure | Title \"TRAVERSE\", line \"one step higher\" | ochre yellow dominant, near-black supporting, cobalt blue accent on the goggles",
+"a masked herald in a tall gilded helmet with a crest of enamel feathers, a smooth gold face plate and a heavy cream tabard over chain mail | flat deep plum field | painterly cold side light from the right with one hard highlight on the gilded helmet | three-quarter bust from below; ornate high-contrast serif title at the top, the feather crest crossing it | Title \"HERALD\", line \"news from afar\" | deep plum dominant, gold supporting, ivory accent on the tabard",
+"a man wildland firefighter in a yellow helmet with goggles pushed up, a soot-dark shirt and a drip torch in his gloved hand | flat charcoal field | hard orange firelight from the lower left catching the helmet and the torch | three-quarter view from a low angle; ultra-condensed title at full height used as a window that masks the figure | Title \"BLAZE\", line \"hold the ridge\" | charcoal dominant, smoke grey supporting, flame orange accent on the drip torch",
+"a sea oracle with a halo of carved ivory shells, a veil of pale pearl lace over the eyes and robes of heavy seafoam silk | flat terracotta field | painterly warm candlelight from the left with one hard highlight on the shell halo | profile bust; ornate high-contrast serif title solid behind the head at the top | Title \"SIBYL\", line \"ask only once\" | terracotta dominant, seafoam green supporting, pearl white accent on the shell halo",
+"a woman night cargo pilot in a flight helmet with a mirrored visor down, a worn flight jacket and an oxygen hose over her chest | flat ice blue field | hard white runway light from the upper right catching the visor | full figure from below; ultra-condensed title in a middle band solid behind the figure | Title \"CARGO\", line \"night freight\" | ice blue dominant, near-black supporting, red accent on the oxygen hose clip",
+"a northern priestess with curved horns of carved bone, a veil of fine silver chain over closed eyes and a high collar of white fur over midnight robes | flat deep navy field | painterly cold aurora-green glow from above with one hard highlight on the horns | full figure from a low angle; ultra-condensed title at full height solid behind the figure | Title \"BOREAL\", line \"north of silence\" | deep navy dominant, silver supporting, aurora green accent on the horn tips"
+],
+"motives": [
+"a woman railway signal engineer in a hooded hi-vis rain jacket, a headset over the hood and a heavy signal lamp in one gloved hand | flat dusty blue field and title word GANTRY",
+"a desert mirage oracle in a mask of hammered brass with closed engraved eyes, a veil of fine sand-coloured silk and a tall fan crown of thin brass rays | flat bone cream field and title word MIRAGE",
+"an older man shipyard welder with a lowered dark welding visor, a scorched leather apron and thick gauntlets, a welding torch held at his side | flat signal red field and title word RIVET",
+"a forest warden in a tall crown of carved pale birch antlers, a veil of moss-green lace over closed eyes and a long cloak of layered dark wool and fern | flat sage teal field and title word WARDEN",
+"a woman alpinist in a scuffed helmet, glacier goggles and a down suit, an ice axe in her hand and a coil of rope over her shoulder | flat ochre yellow field and title word TRAVERSE",
+"a masked herald in a tall gilded helmet with a crest of enamel feathers, a smooth gold face plate and a heavy cream tabard over chain mail | flat deep plum field and title word HERALD",
+"a man wildland firefighter in a yellow helmet with goggles pushed up, a soot-dark shirt and a drip torch in his gloved hand | flat charcoal field and title word BLAZE",
+"a sea oracle with a halo of carved ivory shells, a veil of pale pearl lace over the eyes and robes of heavy seafoam silk | flat terracotta field and title word SIBYL",
+"a woman night cargo pilot in a flight helmet with a mirrored visor down, a worn flight jacket and an oxygen hose over her chest | flat ice blue field and title word CARGO",
+"a northern priestess with curved horns of carved bone, a veil of fine silver chain over closed eyes and a high collar of white fur over midnight robes | flat deep navy field and title word BOREAL"
+],
+"palettes": [
+"dusty blue dominant, near-black supporting, safety orange accent on the lamp",
+"bone cream dominant, umber brown supporting, brass gold accent on the crown",
+"signal red dominant, charcoal supporting, white-hot yellow accent on the torch tip",
+"sage teal dominant, near-black supporting, birch cream accent on the antler crown",
+"ochre yellow dominant, near-black supporting, cobalt blue accent on the goggles",
+"deep plum dominant, gold supporting, ivory accent on the tabard",
+"charcoal dominant, smoke grey supporting, flame orange accent on the drip torch",
+"terracotta dominant, seafoam green supporting, pearl white accent on the shell halo",
+"ice blue dominant, near-black supporting, red accent on the oxygen hose clip",
+"deep navy dominant, silver supporting, aurora green accent on the horn tips"
+],
+"title_words": [
+"GANTRY",
+"MIRAGE",
+"RIVET",
+"WARDEN",
+"TRAVERSE",
+"HERALD",
+"BLAZE",
+"SIBYL",
+"CARGO",
+"BOREAL"
+],
+"lines": [
+"clear the track",
+"what the sand keeps",
+"built to hold",
+"guard the old wood",
+"one step higher",
+"news from afar",
+"hold the ridge",
+"ask only once",
+"night freight",
+"north of silence"
+],
+"kind": [
+"tactical",
+"ornate",
+"tactical",
+"ornate",
+"tactical",
+"ornate",
+"tactical",
+"ornate",
+"tactical",
+"ornate"
+]
+},
+"env": {
+"sets": [
+"a colossal abandoned bronze telescope tilted towards the sky on a high ridge, one tiny figure with a staff walking beneath its lens | high cold plateau, thin drifting cloud below | low raking dawn light from the left with long crisp shadows | one hard diagonal of the telescope tube across an empty sky | slate blue dominant, weathered bronze supporting, red accent on the figure's scarf",
+"seen through a colossal round window in a dark ruined desert fortress wall, an endless sea of dunes with one tiny camel rider crossing | deep sand desert, faint dust haze | low golden sunset light from the right | dark frame within the frame of the round window, the lit dunes beyond | desert amber dominant, deep umber supporting, turquoise accent on the rider's headscarf",
+"a vast terraced palace of white walls and dark tiled hip roofs climbing a snowy mountainside, one tiny figure with a red umbrella crossing an empty courtyard | bright winter morning after fresh snow | bright clear daylight from the upper left with crisp blue shadows | stacked horizontal bands of walls and roofs, the courtyard empty in the lower third | snow cream dominant, charcoal tile supporting, vermilion accent on the umbrella",
+"a colossal glass and iron winter-garden pavilion standing in a flooded meadow, mirrored perfectly in the still water, one tiny figure in a rowboat | flooded spring meadow, morning mist over the water | soft low morning sun from behind the pavilion | symmetrical, the reflection filling the lower half | jade green dominant, mist white supporting, coral accent on the rowboat",
+"a gigantic spiral ramp winding up the inside of an open stone well tower, seen from the bottom looking up at a disc of sky, one tiny figure on the ramp | dry highland town, still air | soft high daylight falling down the shaft | one sweeping spiral curve framing the round sky | sand ochre dominant, shadow brown supporting, sky blue accent in the opening",
+"seen through the open leaves of an immense dark timber fortress gate, a valley of blossoming cherry trees with one tiny figure walking in | mountain fortress valley in spring, light haze | low warm afternoon sun from the left | dark frame within the frame of the gate, the lit valley beyond | charcoal dominant, blossom pink supporting, gold accent on the gate studs",
+"a colossal ring of weathered stone arches standing in a shallow tidal bay, their reflections completing full circles, one tiny figure with a bucket walking the sand | wide tidal bay at low tide, wet sand and pools | low pale dawn light from the right | the arches as a horizontal band mirrored in the wet sand | dawn peach dominant, slate grey supporting, yellow accent on the bucket",
+"a towering stone monastery on a slender sea stack in drifting rain, one tiny boat with a lantern below, soft ink-wash look | grey northern sea in steady rain | soft diffuse overcast light | vertical stack rising from a flat sea band | deep teal dominant, pale mist supporting, warm amber accent on the boat lantern",
+"seen through the great doorway of a vast roofless ruined basilica of pale stone in a snowy birch forest, one tiny figure with a lantern standing in the nave | winter birch forest, light snowfall | low cold blue-hour light with one warm lantern | dark frame within the frame of the doorway, the snowy nave beyond | frost grey dominant, birch white supporting, amber accent on the lantern",
+"an immense whitewashed stepped village of domes and stairs on a sheer island cliff, one tiny sailboat on the sea below | sunny island cliff above an open sea | bright high summer sun from the upper right with crisp shadows | one hard diagonal of the cliff from upper left to the sea | aegean blue dominant, lime white supporting, terracotta accent on one dome"
+],
+"motives": [
+"a colossal abandoned bronze telescope tilted towards the sky on a high ridge, one tiny figure with a staff walking beneath its lens | high cold plateau, thin drifting cloud below",
+"seen through a colossal round window in a dark ruined desert fortress wall, an endless sea of dunes with one tiny camel rider crossing | deep sand desert, faint dust haze",
+"a vast terraced palace of white walls and dark tiled hip roofs climbing a snowy mountainside, one tiny figure with a red umbrella crossing an empty courtyard | bright winter morning after fresh snow",
+"a colossal glass and iron winter-garden pavilion standing in a flooded meadow, mirrored perfectly in the still water, one tiny figure in a rowboat | flooded spring meadow, morning mist over the water",
+"a gigantic spiral ramp winding up the inside of an open stone well tower, seen from the bottom looking up at a disc of sky, one tiny figure on the ramp | dry highland town, still air",
+"seen through the open leaves of an immense dark timber fortress gate, a valley of blossoming cherry trees with one tiny figure walking in | mountain fortress valley in spring, light haze",
+"a colossal ring of weathered stone arches standing in a shallow tidal bay, their reflections completing full circles, one tiny figure with a bucket walking the sand | wide tidal bay at low tide, wet sand and pools",
+"a towering stone monastery on a slender sea stack in drifting rain, one tiny boat with a lantern below, soft ink-wash look | grey northern sea in steady rain",
+"seen through the great doorway of a vast roofless ruined basilica of pale stone in a snowy birch forest, one tiny figure with a lantern standing in the nave | winter birch forest, light snowfall",
+"an immense whitewashed stepped village of domes and stairs on a sheer island cliff, one tiny sailboat on the sea below | sunny island cliff above an open sea"
+],
+"palettes": [
+"slate blue dominant, weathered bronze supporting, red accent on the figure's scarf",
+"desert amber dominant, deep umber supporting, turquoise accent on the rider's headscarf",
+"snow cream dominant, charcoal tile supporting, vermilion accent on the umbrella",
+"jade green dominant, mist white supporting, coral accent on the rowboat",
+"sand ochre dominant, shadow brown supporting, sky blue accent in the opening",
+"charcoal dominant, blossom pink supporting, gold accent on the gate studs",
+"dawn peach dominant, slate grey supporting, yellow accent on the bucket",
+"deep teal dominant, pale mist supporting, warm amber accent on the boat lantern",
+"frost grey dominant, birch white supporting, amber accent on the lantern",
+"aegean blue dominant, lime white supporting, terracotta accent on one dome"
+]
+}
+},
+"rw": {
+"full": [
+[
+"Living Room Ideas",
+"Sunken living room of a cliffside island villa with a built-in limewashed banquette, one low olive-wood table and a wide arched opening",
+"unnamed sea cliffs above deep blue water",
+"bright clear morning sun",
+"eye level one-point view through the arch, banquette in the foreground, 24 mm",
+"warm ivory dominant, sea blue supporting, olive green accent on one olive branch in a jar"
+],
+[
+"Hotel Style Bedroom Ideas",
+"Bedroom of a restored wine estate with a low oak bed in white linen, exposed limestone walls and tall steel French doors",
+"unnamed rolling vineyard hills in rows",
+"soft bright morning daylight",
+"eye level two-point corner view, 28 mm",
+"limestone beige dominant, vine green supporting, wine red accent on one folded throw"
+],
+[
+"Kitchen & Dining Ideas",
+"Chalet kitchen of larch and honed slate with a long dining table for eight under one wide picture window",
+"unnamed alpine peak with a glacier above a green valley",
+"bright clear morning sun",
+"eye level one-point view down the table, 28 mm",
+"honey oak dominant, alpine blue supporting, red accent on one bowl of apples"
+],
+[
+"Spa Bathroom Ideas",
+"Bathroom of a desert dune lodge with a sunken plaster tub, curved clay walls and one low horizontal window at tub level",
+"unnamed golden sand dunes",
+"bright crisp morning sun",
+"eye level one-point view, tub in the foreground, 24 mm",
+"sand dominant, sky blue supporting, sage green accent on one folded towel"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Stepped basalt-edged lap pool cut into a terraced hillside below a bamboo-roofed pavilion, two teak loungers and one white parasol",
+"unnamed green rice terraces stepping down a valley",
+"bright clear morning sun",
+"high three-quarter view from the house roof, 28 mm",
+"rice green dominant, pool teal supporting, white accent on the parasol"
+],
+[
+"Luxury Home Decor Ideas",
+"Open safari lodge lounge under a high thatched roof with two deep canvas sofas and one carved wood coffee table",
+"unnamed golden savanna with one acacia tree",
+"soft bright morning daylight",
+"eye level one-point view, sofas in the foreground, 28 mm",
+"savanna gold dominant, walnut brown supporting, rust orange accent on one cushion"
+],
+[
+"Villa & Holiday Home Interiors",
+"Flagstone gallery foyer of a converted riverside mill, its old timber hoist beam kept above a floating oak stair and a full-height glass gable",
+"unnamed green river valley with a slow river",
+"soft bright daylight",
+"eye level two-point view, stair in the foreground, 24 mm",
+"soft stone grey dominant, river green supporting, brass accent on the stair rail"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Private grass tennis court of a country estate with a covered timber loggia and two cane chairs",
+"unnamed manicured lawn estate with clipped yew hedges",
+"bright clear morning sun with crisp shadows",
+"high aerial view from above the loggia, 35 mm",
+"lawn green dominant, cream supporting, terracotta accent on the loggia roof"
+],
+[
+"Interior Styles: Mediterranean, Coastal & Japandi",
+"Japandi reading room of a forest cabin with a low cedar daybed, paper screens slid open and one bonsai on a plinth",
+"unnamed misty pine forest",
+"soft bright morning daylight",
+"eye level one-point view through the open screens, 35 mm",
+"pale cedar beige dominant, pine green supporting, deep red accent on one bowl"
+],
+[
+"Room Decor Ideas",
+"Lakeside boathouse lounge with a deep cream sofa, a wool rug and one wall of glass doors folded open to a jetty",
+"unnamed calm mountain lake with a wooden jetty",
+"bright clear morning sun",
+"eye level one-point view, sofa in the foreground, 28 mm",
+"pale concrete grey dominant, lake blue supporting, yellow accent on one throw"
+],
+[
+"Living Room Ideas",
+"Fortieth-floor sky lounge clad in smoked oak panels with a curved charcoal boucle sofa, one round travertine drum table and a wraparound corner window",
+"unnamed city skyline of anonymous towers at sunset",
+"golden hour, warm 2700 K lamps inside",
+"eye level two-point corner view, 28 mm",
+"charcoal dominant, sunset peach supporting, amber accent on one lamp"
+],
+[
+"Hotel Style Bedroom Ideas",
+"Glass-walled bedroom of a polar lodge with a low bed in grey wool and one sheepskin on an oak bench",
+"unnamed endless snowfield under a pale sky",
+"blue hour, warm bedside lamps inside",
+"eye level one-point view, bed in the foreground, 24 mm",
+"warm ivory dominant, snow blue supporting, amber accent on the bedside lamp"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Lava-stone fire pit lounge of a volcanic island villa with built-in low seating and cream cushions",
+"unnamed smoking volcano across a calm bay",
+"dusk with warm fire glow",
+"eye level one-point view across the fire pit, 28 mm",
+"basalt charcoal dominant, dusk lavender supporting, flame orange accent on the fire"
+],
+[
+"Spa Bathroom Ideas",
+"Stone bathroom of a karst valley retreat with a carved stone tub before an open glass wall",
+"unnamed misty karst cliffs above a green river",
+"dusk with warm lantern glow",
+"eye level one-point view, tub in the foreground, 24 mm",
+"travertine beige dominant, misty jade supporting, candle gold accent on one lantern"
+],
+[
+"Lighting Ideas",
+"Jungle pavilion dining room with one oversized woven rattan pendant over a teak table and open sides",
+"unnamed dense green jungle canopy",
+"blue hour, warm 2700 K pendant glow",
+"eye level one-point view under the pendant, 28 mm",
+"walnut brown dominant, jungle green supporting, warm amber accent on the pendant"
+],
+[
+"Kitchen & Dining Ideas",
+"Fjord house kitchen with a black steel and oak island, one row of low pendants and a tall glass gable",
+"unnamed deep fjord between steep green mountains",
+"fading golden hour, warm interior glow",
+"eye level two-point view across the island, 28 mm",
+"honey oak dominant, fjord blue supporting, copper accent on the pendants"
+],
+[
+"Luxury Home Decor Ideas",
+"Dune-top beach house lounge with a deep sand linen sofa, a jute rug and the whole facade slid open",
+"unnamed tidal marsh and dunes under a wide sky",
+"golden hour with lanterns lit",
+"eye level one-point view, sofa in the foreground, 24 mm",
+"sand dominant, marsh green supporting, sunset coral accent on the sky band"
+],
+[
+"Room Decor Ideas",
+"Library snug of a woodland lodge with a leather club chair, a fireplace in stacked stone and plain unlettered books",
+"unnamed autumn birch woods in rain",
+"cozy rainy dusk, firelight and one lamp",
+"eye level two-point view, chair in the foreground, 35 mm",
+"walnut brown dominant, rain grey supporting, flame orange accent on the fire"
+],
+[
+"Villa & Holiday Home Interiors",
+"Cantilevered canyon-edge villa living hall with a long low sofa and a glass wall over the drop",
+"unnamed red sandstone canyon",
+"fading golden hour, warm interior glow",
+"eye level one-point view, sofa in the foreground, 24 mm",
+"pale concrete grey dominant, canyon red supporting, warm amber accent on one floor lamp"
+],
+[
+"Hotel Style Bedroom Ideas",
+"Tea-plantation bungalow bedroom with a carved teak bed, mosquito net and a wood-burning stove",
+"unnamed misty tea hills in rain",
+"cozy rainy night, stove glow and one bedside lamp",
+"eye level one-point view, bed in the foreground, 28 mm",
+"charcoal dominant, tea green supporting, stove orange accent on the fire"
+]
+],
+"motives": [
+"Sunken living room of a cliffside island villa with a built-in limewashed banquette, one low olive-wood table and a wide arched opening | unnamed sea cliffs above deep blue water | bright clear morning sun | eye level one-point view through the arch, banquette in the foreground, 24 mm",
+"Bedroom of a restored wine estate with a low oak bed in white linen, exposed limestone walls and tall steel French doors | unnamed rolling vineyard hills in rows | soft bright morning daylight | eye level two-point corner view, 28 mm",
+"Chalet kitchen of larch and honed slate with a long dining table for eight under one wide picture window | unnamed alpine peak with a glacier above a green valley | bright clear morning sun | eye level one-point view down the table, 28 mm",
+"Bathroom of a desert dune lodge with a sunken plaster tub, curved clay walls and one low horizontal window at tub level | unnamed golden sand dunes | bright crisp morning sun | eye level one-point view, tub in the foreground, 24 mm",
+"Stepped basalt-edged lap pool cut into a terraced hillside below a bamboo-roofed pavilion, two teak loungers and one white parasol | unnamed green rice terraces stepping down a valley | bright clear morning sun | high three-quarter view from the house roof, 28 mm",
+"Open safari lodge lounge under a high thatched roof with two deep canvas sofas and one carved wood coffee table | unnamed golden savanna with one acacia tree | soft bright morning daylight | eye level one-point view, sofas in the foreground, 28 mm",
+"Flagstone gallery foyer of a converted riverside mill, its old timber hoist beam kept above a floating oak stair and a full-height glass gable | unnamed green river valley with a slow river | soft bright daylight | eye level two-point view, stair in the foreground, 24 mm",
+"Private grass tennis court of a country estate with a covered timber loggia and two cane chairs | unnamed manicured lawn estate with clipped yew hedges | bright clear morning sun with crisp shadows | high aerial view from above the loggia, 35 mm",
+"Japandi reading room of a forest cabin with a low cedar daybed, paper screens slid open and one bonsai on a plinth | unnamed misty pine forest | soft bright morning daylight | eye level one-point view through the open screens, 35 mm",
+"Lakeside boathouse lounge with a deep cream sofa, a wool rug and one wall of glass doors folded open to a jetty | unnamed calm mountain lake with a wooden jetty | bright clear morning sun | eye level one-point view, sofa in the foreground, 28 mm",
+"Fortieth-floor sky lounge clad in smoked oak panels with a curved charcoal boucle sofa, one round travertine drum table and a wraparound corner window | unnamed city skyline of anonymous towers at sunset | golden hour, warm 2700 K lamps inside | eye level two-point corner view, 28 mm",
+"Glass-walled bedroom of a polar lodge with a low bed in grey wool and one sheepskin on an oak bench | unnamed endless snowfield under a pale sky | blue hour, warm bedside lamps inside | eye level one-point view, bed in the foreground, 24 mm",
+"Lava-stone fire pit lounge of a volcanic island villa with built-in low seating and cream cushions | unnamed smoking volcano across a calm bay | dusk with warm fire glow | eye level one-point view across the fire pit, 28 mm",
+"Stone bathroom of a karst valley retreat with a carved stone tub before an open glass wall | unnamed misty karst cliffs above a green river | dusk with warm lantern glow | eye level one-point view, tub in the foreground, 24 mm",
+"Jungle pavilion dining room with one oversized woven rattan pendant over a teak table and open sides | unnamed dense green jungle canopy | blue hour, warm 2700 K pendant glow | eye level one-point view under the pendant, 28 mm",
+"Fjord house kitchen with a black steel and oak island, one row of low pendants and a tall glass gable | unnamed deep fjord between steep green mountains | fading golden hour, warm interior glow | eye level two-point view across the island, 28 mm",
+"Dune-top beach house lounge with a deep sand linen sofa, a jute rug and the whole facade slid open | unnamed tidal marsh and dunes under a wide sky | golden hour with lanterns lit | eye level one-point view, sofa in the foreground, 24 mm",
+"Library snug of a woodland lodge with a leather club chair, a fireplace in stacked stone and plain unlettered books | unnamed autumn birch woods in rain | cozy rainy dusk, firelight and one lamp | eye level two-point view, chair in the foreground, 35 mm",
+"Cantilevered canyon-edge villa living hall with a long low sofa and a glass wall over the drop | unnamed red sandstone canyon | fading golden hour, warm interior glow | eye level one-point view, sofa in the foreground, 24 mm",
+"Tea-plantation bungalow bedroom with a carved teak bed, mosquito net and a wood-burning stove | unnamed misty tea hills in rain | cozy rainy night, stove glow and one bedside lamp | eye level one-point view, bed in the foreground, 28 mm"
+],
+"palettes": [
+"warm ivory dominant, sea blue supporting, olive green accent on one olive branch in a jar",
+"limestone beige dominant, vine green supporting, wine red accent on one folded throw",
+"honey oak dominant, alpine blue supporting, red accent on one bowl of apples",
+"sand dominant, sky blue supporting, sage green accent on one folded towel",
+"rice green dominant, pool teal supporting, white accent on the parasol",
+"savanna gold dominant, walnut brown supporting, rust orange accent on one cushion",
+"soft stone grey dominant, river green supporting, brass accent on the stair rail",
+"lawn green dominant, cream supporting, terracotta accent on the loggia roof",
+"pale cedar beige dominant, pine green supporting, deep red accent on one bowl",
+"pale concrete grey dominant, lake blue supporting, yellow accent on one throw",
+"charcoal dominant, sunset peach supporting, amber accent on one lamp",
+"warm ivory dominant, snow blue supporting, amber accent on the bedside lamp",
+"basalt charcoal dominant, dusk lavender supporting, flame orange accent on the fire",
+"travertine beige dominant, misty jade supporting, candle gold accent on one lantern",
+"walnut brown dominant, jungle green supporting, warm amber accent on the pendant",
+"honey oak dominant, fjord blue supporting, copper accent on the pendants",
+"sand dominant, marsh green supporting, sunset coral accent on the sky band",
+"walnut brown dominant, rain grey supporting, flame orange accent on the fire",
+"pale concrete grey dominant, canyon red supporting, warm amber accent on one floor lamp",
+"charcoal dominant, tea green supporting, stove orange accent on the fire"
+],
+"boards": [
+"Living Room Ideas",
+"Hotel Style Bedroom Ideas",
+"Kitchen & Dining Ideas",
+"Spa Bathroom Ideas",
+"Outdoor Living & Pool Terrace Ideas",
+"Luxury Home Decor Ideas",
+"Villa & Holiday Home Interiors",
+"Outdoor Living & Pool Terrace Ideas",
+"Interior Styles: Mediterranean, Coastal & Japandi",
+"Room Decor Ideas",
+"Living Room Ideas",
+"Hotel Style Bedroom Ideas",
+"Outdoor Living & Pool Terrace Ideas",
+"Spa Bathroom Ideas",
+"Lighting Ideas",
+"Kitchen & Dining Ideas",
+"Luxury Home Decor Ideas",
+"Room Decor Ideas",
+"Villa & Holiday Home Interiors",
+"Hotel Style Bedroom Ideas"
+]
+},
+"qa": {
+"full": [
+[
+"Academic Weapon",
+"a fictional student small from behind at a long refectory table under a hammerbeam roof, one closed plain grey notebook and a green banker lamp, the surfaces bare except what is named: NO papers, no documents, no screens",
+"invented hammerbeam hall of a fen college",
+"single lamp at 2700K, deep shadows",
+"35mm from behind",
+"oak brown dominant, shadow charcoal supporting, lamp green accent"
+],
+[
+"Aesthetic Study Spaces & Desk Setup",
+"a white oak desk under a skylight with one closed plain cream notebook, a glass carafe of water and a small olive tree in a pot, the surfaces bare except what is named: NO papers, no documents, no screens",
+"invented whitewashed loft above a harbour town",
+"soft cool overcast daylight",
+"50mm at desk height",
+"linen cream dominant, harbour grey supporting, olive green accent"
+],
+[
+"Dark Academia & Library Aesthetic",
+"a spiral iron stair rising through tiers of plain unlettered bookcases with one brass reading lamp on a landing",
+"invented circular tower library of a lakeside abbey",
+"single tungsten lamp at 2700K, deep shadows",
+"24mm looking up the stair",
+"mahogany brown dominant, iron charcoal supporting, brass accent on the lamp"
+],
+[
+"Executive Office & Workspace Aesthetic",
+"an empty walnut desk with one leather chair turned to a wall of glass, the desk bare except one closed plain folder, no screens",
+"invented corner office high above an unnamed river city in fog",
+"soft cool morning daylight",
+"35mm from the doorway",
+"fog grey dominant, walnut brown supporting, cognac accent on the chair"
+],
+[
+"Study Motivation & Discipline",
+"a single racing scull resting upside down on trestles at the end of a weathered jetty, oars laid beside it, nobody there",
+"invented college boathouse on a quiet river",
+"low golden sunrise light",
+"85mm compressed along the jetty",
+"river slate dominant, mist cream supporting, sunrise amber accent"
+],
+[
+"Productivity, Routines & Deep Work",
+"an early morning reading chair by a tall window with one cup of black coffee and one closed plain notebook on a side table, the surfaces bare except what is named: NO papers, no documents, no screens",
+"invented townhouse study on a quiet square",
+"low golden sunrise light",
+"50mm at seat height",
+"honey oak dominant, dawn blue supporting, cup white accent"
+],
+[
+"University & Campus Aesthetic",
+"a cloister walk of pale stone arches with a square lawn and one fictional student small from behind",
+"invented hillside university cloister",
+"soft cool overcast daylight",
+"35mm one-point down the cloister",
+"stone sand dominant, lawn green supporting, burgundy accent on the scarf"
+],
+[
+"Career Success & Business Aesthetic",
+"an empty boardroom of dark oak with twelve leather chairs and one window wall onto a harbour at blue hour, the table completely bare",
+"invented harbour headquarters boardroom",
+"blue hour, one warm desk lamp",
+"24mm from the head of the table",
+"navy blue dominant, oak brown supporting, lamp gold accent"
+],
+[
+"Old Money Aesthetic",
+"a croquet lawn before a long stone country house with two empty cane chairs in the shade of a cedar",
+"invented country house above a river meadow",
+"soft golden late afternoon sun",
+"50mm at lawn level",
+"lawn green dominant, stone cream supporting, terracotta accent on the roof"
+],
+[
+"Luxury Lifestyle Aesthetic",
+"a wicker room-service trolley with a silver cloche, pastries and a jug of blood orange juice parked on a sunlit terrace above the sea",
+"invented clifftop hotel suite above a quiet bay",
+"bright soft morning daylight",
+"35mm from the bed end",
+"linen white dominant, bay teal supporting, orange accent on the juice"
+],
+[
+"Money Mindset & Wealth Quotes",
+"a long gravel drive lined with plane trees leading to the closed iron gate of an invented estate",
+"invented plane-tree avenue in farm country",
+"low golden evening sun",
+"85mm compressed down the drive",
+"gravel sand dominant, plane green supporting, sunset gold accent"
+],
+[
+"Success Mindset & Motivation Quotes",
+"a fictional hiker small from behind on a summit ridge above a cloud sea, arms relaxed",
+"invented knife-edge basalt ridge above a morning cloud sea",
+"low golden sunrise light",
+"85mm from a lower ridge",
+"cloud cream dominant, ridge slate supporting, sunrise coral accent"
+],
+[
+"Vision Board & Goal Setting",
+"a slanted cartographer's drafting table with one rolled blank chart, a brass compass and a pair of dividers beside a frosted window, the surfaces bare except what is named: NO papers, no documents, no screens",
+"invented mountain cabin study",
+"blue hour with one warm window",
+"50mm at desk height",
+"midnight blue dominant, oak brown supporting, brass accent on the compass"
+],
+[
+"Dream House & Estate Aesthetic",
+"a modern stone and glass house glowing on a lakeshore with a long timber dock",
+"invented lakeshore estate below forested hills",
+"low golden evening sun",
+"35mm from the water",
+"lake slate dominant, stone cream supporting, window gold accent"
+],
+[
+"Private Jet, Yacht & Supercar Aesthetic",
+"an invented, unrecognisable long-bonnet grand-tourer coupe of no real make or model, no badges, no plates, parked on a cliff road lay-by",
+"invented gravel lay-by on a headland road above a quiet bay",
+"low golden sunrise light",
+"85mm side view from across the road",
+"sea blue dominant, rock sand supporting, deep green accent on the car paint"
+],
+[
+"Academic Weapon",
+"a fictional student small from behind walking across a snowy quad towards a lit library at dusk, a closed plain satchel over one shoulder",
+"invented northern college quad in snow",
+"blue hour with one warm window",
+"85mm compressed across the quad",
+"snow blue dominant, stone grey supporting, window amber accent"
+],
+[
+"Dark Academia & Library Aesthetic",
+"a reading carrel of carved dark wood with one closed plain leather book and one candle in a high stone window bay, the surfaces bare except what is named: NO papers, no documents, no screens",
+"invented vaulted reading room of a cathedral school",
+"one candle and one lamp at 2700K",
+"35mm at carrel height",
+"oxblood red dominant, stone charcoal supporting, candle gold accent"
+],
+[
+"Executive Office & Workspace Aesthetic",
+"a quiet home office with a long oak desk, one leather chair and a glass wall onto a pine forest in light rain, the desk bare except one closed plain notebook, no screens",
+"invented forest villa office",
+"soft cool overcast daylight",
+"24mm two-point corner view",
+"pine green dominant, oak honey supporting, cognac accent on the chair"
+],
+[
+"Old Money Aesthetic",
+"a wood-panelled morning room with two wingback chairs, a silver tea service on a low table and tall sash windows onto a park",
+"invented town house overlooking a private park",
+"soft golden late afternoon sun",
+"35mm at seat height",
+"walnut brown dominant, park green supporting, silver accent on the tea service"
+],
+[
+"Productivity, Routines & Deep Work",
+"a fictional runner small from behind on an empty lakeside path at dawn, breath visible in the cold air",
+"invented lakeside promenade in late autumn",
+"low golden sunrise light",
+"85mm compressed along the path",
+"lake grey dominant, birch gold supporting, red accent on the jacket"
+]
+],
+"motives": [
+"a fictional student small from behind at a long refectory table under a hammerbeam roof, one closed plain grey notebook and a green banker lamp, the surfaces bare except what is named: NO papers, no documents, no screens | invented hammerbeam hall of a fen college | single lamp at 2700K, deep shadows | 35mm from behind",
+"a white oak desk under a skylight with one closed plain cream notebook, a glass carafe of water and a small olive tree in a pot, the surfaces bare except what is named: NO papers, no documents, no screens | invented whitewashed loft above a harbour town | soft cool overcast daylight | 50mm at desk height",
+"a spiral iron stair rising through tiers of plain unlettered bookcases with one brass reading lamp on a landing | invented circular tower library of a lakeside abbey | single tungsten lamp at 2700K, deep shadows | 24mm looking up the stair",
+"an empty walnut desk with one leather chair turned to a wall of glass, the desk bare except one closed plain folder, no screens | invented corner office high above an unnamed river city in fog | soft cool morning daylight | 35mm from the doorway",
+"a single racing scull resting upside down on trestles at the end of a weathered jetty, oars laid beside it, nobody there | invented college boathouse on a quiet river | low golden sunrise light | 85mm compressed along the jetty",
+"an early morning reading chair by a tall window with one cup of black coffee and one closed plain notebook on a side table, the surfaces bare except what is named: NO papers, no documents, no screens | invented townhouse study on a quiet square | low golden sunrise light | 50mm at seat height",
+"a cloister walk of pale stone arches with a square lawn and one fictional student small from behind | invented hillside university cloister | soft cool overcast daylight | 35mm one-point down the cloister",
+"an empty boardroom of dark oak with twelve leather chairs and one window wall onto a harbour at blue hour, the table completely bare | invented harbour headquarters boardroom | blue hour, one warm desk lamp | 24mm from the head of the table",
+"a croquet lawn before a long stone country house with two empty cane chairs in the shade of a cedar | invented country house above a river meadow | soft golden late afternoon sun | 50mm at lawn level",
+"a wicker room-service trolley with a silver cloche, pastries and a jug of blood orange juice parked on a sunlit terrace above the sea | invented clifftop hotel suite above a quiet bay | bright soft morning daylight | 35mm from the bed end",
+"a long gravel drive lined with plane trees leading to the closed iron gate of an invented estate | invented plane-tree avenue in farm country | low golden evening sun | 85mm compressed down the drive",
+"a fictional hiker small from behind on a summit ridge above a cloud sea, arms relaxed | invented knife-edge basalt ridge above a morning cloud sea | low golden sunrise light | 85mm from a lower ridge",
+"a slanted cartographer's drafting table with one rolled blank chart, a brass compass and a pair of dividers beside a frosted window, the surfaces bare except what is named: NO papers, no documents, no screens | invented mountain cabin study | blue hour with one warm window | 50mm at desk height",
+"a modern stone and glass house glowing on a lakeshore with a long timber dock | invented lakeshore estate below forested hills | low golden evening sun | 35mm from the water",
+"an invented, unrecognisable long-bonnet grand-tourer coupe of no real make or model, no badges, no plates, parked on a cliff road lay-by | invented gravel lay-by on a headland road above a quiet bay | low golden sunrise light | 85mm side view from across the road",
+"a fictional student small from behind walking across a snowy quad towards a lit library at dusk, a closed plain satchel over one shoulder | invented northern college quad in snow | blue hour with one warm window | 85mm compressed across the quad",
+"a reading carrel of carved dark wood with one closed plain leather book and one candle in a high stone window bay, the surfaces bare except what is named: NO papers, no documents, no screens | invented vaulted reading room of a cathedral school | one candle and one lamp at 2700K | 35mm at carrel height",
+"a quiet home office with a long oak desk, one leather chair and a glass wall onto a pine forest in light rain, the desk bare except one closed plain notebook, no screens | invented forest villa office | soft cool overcast daylight | 24mm two-point corner view",
+"a wood-panelled morning room with two wingback chairs, a silver tea service on a low table and tall sash windows onto a park | invented town house overlooking a private park | soft golden late afternoon sun | 35mm at seat height",
+"a fictional runner small from behind on an empty lakeside path at dawn, breath visible in the cold air | invented lakeside promenade in late autumn | low golden sunrise light | 85mm compressed along the path"
+],
+"palettes": [
+"oak brown dominant, shadow charcoal supporting, lamp green accent",
+"linen cream dominant, harbour grey supporting, olive green accent",
+"mahogany brown dominant, iron charcoal supporting, brass accent on the lamp",
+"fog grey dominant, walnut brown supporting, cognac accent on the chair",
+"river slate dominant, mist cream supporting, sunrise amber accent",
+"honey oak dominant, dawn blue supporting, cup white accent",
+"stone sand dominant, lawn green supporting, burgundy accent on the scarf",
+"navy blue dominant, oak brown supporting, lamp gold accent",
+"lawn green dominant, stone cream supporting, terracotta accent on the roof",
+"linen white dominant, bay teal supporting, orange accent on the juice",
+"gravel sand dominant, plane green supporting, sunset gold accent",
+"cloud cream dominant, ridge slate supporting, sunrise coral accent",
+"midnight blue dominant, oak brown supporting, brass accent on the compass",
+"lake slate dominant, stone cream supporting, window gold accent",
+"sea blue dominant, rock sand supporting, deep green accent on the car paint",
+"snow blue dominant, stone grey supporting, window amber accent",
+"oxblood red dominant, stone charcoal supporting, candle gold accent",
+"pine green dominant, oak honey supporting, cognac accent on the chair",
+"walnut brown dominant, park green supporting, silver accent on the tea service",
+"lake grey dominant, birch gold supporting, red accent on the jacket"
+],
+"boards": [
+"Academic Weapon",
+"Aesthetic Study Spaces & Desk Setup",
+"Dark Academia & Library Aesthetic",
+"Executive Office & Workspace Aesthetic",
+"Study Motivation & Discipline",
+"Productivity, Routines & Deep Work",
+"University & Campus Aesthetic",
+"Career Success & Business Aesthetic",
+"Old Money Aesthetic",
+"Luxury Lifestyle Aesthetic",
+"Money Mindset & Wealth Quotes",
+"Success Mindset & Motivation Quotes",
+"Vision Board & Goal Setting",
+"Dream House & Estate Aesthetic",
+"Private Jet, Yacht & Supercar Aesthetic",
+"Academic Weapon",
+"Dark Academia & Library Aesthetic",
+"Executive Office & Workspace Aesthetic",
+"Old Money Aesthetic",
+"Productivity, Routines & Deep Work"
+]
+}
+}
