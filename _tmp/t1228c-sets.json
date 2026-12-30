@@ -1,0 +1,650 @@
+{
+"am": {
+"motives": [
+"PULSEKOI over-ear headphones worn by a stone lion statue outside a shuttered old bank | rain-wet plaza at blue hour, nothing written anywhere | one sodium street lamp from the right | silly: the stone lion guarding the night in headphones; worm's-eye low angle looking up",
+"PULSEKOI earbud case on the windowsill of a night ferry cabin | ferry crossing a dark harbour with distant plain lights, nothing written anywhere | one warm cabin reading lamp at 2700K | cozy: the crossing home with one song on repeat; macro detail",
+"PULSEKOI shipping box under the arm of a courier riding a bicycle | empty cable-stayed bridge deck at blue hour with long cable shadows, nothing written anywhere | low red tail-light glow and one street lamp | serious minimal: one tiny rider crossing a vast empty bridge; compressed telephoto from far away",
+"PULSEKOI headphones on the head of a mannequin in a closed tailor's shop window | quiet covered arcade passage at night, nothing written anywhere | warm shop-window light from inside | silly: the mannequin seems to dance alone after closing time; wide-angle with exaggerated perspective",
+"PULSEKOI koi mark on one vermilion umbrella in a crowd of black umbrellas | city crossing seen from above in heavy rain at night, nothing written anywhere | street lamps and wet reflections | abstract colour composition: one red circle among many black circles; top-down overhead view",
+"PULSEKOI over-ear headphones resting on the closed lid of a black grand piano | empty jazz club after closing, chairs on tables | one warm spotlight from above | serious minimal: the last note of the night; macro detail",
+"PULSEKOI earbud charging case on the shelf of an open fridge door | small apartment kitchen at 2 a.m. | cold fridge light from inside | silly: a midnight raid for cold noodles and music; fisheye POV from inside the fridge",
+"PULSEKOI headphones hanging from an iron hook on a lighthouse door | rocky coastal lighthouse at blue hour, nothing written anywhere | one warm door lamp under the slow lighthouse beam | serious minimal: the keeper's quiet night shift; compressed telephoto from far away",
+"PULSEKOI headphone case on a patchwork quilt beside a sleeping cat | attic bedroom on a rainy night, rain on the skylight | one warm bedside lamp at 2700K | cozy: the cat asleep on the headphone cable; top-down flat lay",
+"PULSEKOI LED wordmark on a single lit kiosk at the end of a long empty pier | wooden pier over black water at night, nothing else written anywhere | the kiosk's own light and its long reflection | abstract colour composition: one bright rectangle and its mirror on the water; wide-angle with exaggerated perspective",
+"PULSEKOI headphones worn by a scarecrow in a rooftop vegetable garden | rooftop garden among plain towers at blue hour, nothing written anywhere | one warm string bulb overhead | silly: the scarecrow listening to the city; worm's-eye low angle looking up",
+"PULSEKOI earbud case on a hotel room-service tray beside a bowl of ramen | high hotel room window over a rainy city, nothing written anywhere | one warm desk lamp at 2700K | cozy: a late check-in dinner with music; top-down flat lay",
+"PULSEKOI headphones on a lone traveller seen from behind at the end of an empty underground platform | deep underground station with blank tiled walls, nothing written anywhere | cool overhead tube light with a warm train headlight approaching | serious minimal: one figure, one long platform, one light coming; compressed telephoto down the platform",
+"PULSEKOI wordmark on the sliding door of a single vermilion delivery van | empty industrial street at night with plain walls, nothing else written anywhere | one sodium lamp from directly above | abstract colour composition: a cone of amber light, one red van, deep dark around; wide-angle high angle from a rooftop",
+"PULSEKOI travel pouch tucked into the sun visor of a parked night taxi | inside a taxi in heavy rain at night, soft blurred city lights outside, nothing written anywhere | warm dashboard glow against cold rain light | cozy: the driver's quiet break between rides; fisheye close-up from the back seat",
+"PULSEKOI earcups placed around a round goldfish bowl as if the fish were listening | apartment desk by a rainy window at night | one warm desk lamp from the left | silly: the goldfish gets the good sound; macro detail",
+"PULSEKOI LED wordmark seen only as a reflection in one puddle under a dark overpass | overpass with bare concrete pillars at night, nothing else written anywhere | one lit screen off-frame, visible only in the reflection | abstract colour composition: the logo exists only in the water; top-down view into the puddle",
+"PULSEKOI headphone case on the seat of the one lit gondola of a stopped Ferris wheel | seaside funfair closed for the night, nothing written anywhere | one warm work lamp inside the gondola | serious minimal: everything still, one gondola glowing high up; compressed telephoto from far away",
+"PULSEKOI over-ear headphones on a wool blanket beside a small camping stove | rooftop tent on a car parked at a mountain pass at night, nothing written anywhere | warm stove flame and one small lantern | cozy: tea, stars and one album before sleep; wide-angle with exaggerated perspective",
+"PULSEKOI koi mark on the tail fin of a small vermilion seaplane moored at a wooden dock | still mountain lake at dusk with one warm cabin light, nothing else written anywhere | low last light from behind the hills | abstract colour composition: one red plane and its perfect mirror image; compressed telephoto from far away"
+],
+"palettes": [
+"rain slate blue dominant, sodium amber supporting, koi vermilion accent on the headphones",
+"warm tungsten amber dominant, petrol teal supporting, koi vermilion accent on the case",
+"petrol teal dominant, pearl white supporting, koi vermilion accent on the box",
+"brass amber dominant, deep teal shadow supporting, koi vermilion accent on the headphones",
+"wet asphalt charcoal dominant, pearl white supporting, koi vermilion accent on the umbrella",
+"warm spotlight gold dominant, black lacquer supporting, koi vermilion accent on the earcup logo",
+"fridge ice blue dominant, pearl white supporting, koi vermilion accent on the case",
+"deep sea teal dominant, pearl white supporting, koi vermilion accent on the headphones",
+"quilt copper dominant, rain slate supporting, koi vermilion accent on the case",
+"night navy dominant, kiosk amber supporting, koi vermilion accent on the wordmark",
+"dusk teal dominant, pearl white supporting, koi vermilion accent on the headphones",
+"ramen broth amber dominant, rain slate supporting, koi vermilion accent on the case",
+"cool tile grey dominant, tunnel teal supporting, koi vermilion accent on the headphones",
+"sodium amber dominant, deep shadow teal supporting, koi vermilion accent on the van door",
+"wet glass teal dominant, dashboard amber supporting, koi vermilion accent on the pouch",
+"lamp honey dominant, window slate supporting, koi vermilion accent on the earcups",
+"concrete charcoal dominant, pearl white supporting, koi vermilion accent on the reflected wordmark",
+"midnight blue dominant, work-lamp amber supporting, koi vermilion accent on the case",
+"lantern copper dominant, night teal supporting, koi vermilion accent on the headphones",
+"dusk peach dominant, lake teal supporting, koi vermilion accent on the tail fin"
+],
+"full": [
+[
+"PULSEKOI over-ear headphones worn by a stone lion statue outside a shuttered old bank",
+"rain-wet plaza at blue hour, nothing written anywhere",
+"one sodium street lamp from the right",
+"silly: the stone lion guarding the night in headphones; worm's-eye low angle looking up",
+"rain slate blue dominant, sodium amber supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI earbud case on the windowsill of a night ferry cabin",
+"ferry crossing a dark harbour with distant plain lights, nothing written anywhere",
+"one warm cabin reading lamp at 2700K",
+"cozy: the crossing home with one song on repeat; macro detail",
+"warm tungsten amber dominant, petrol teal supporting, koi vermilion accent on the case"
+],
+[
+"PULSEKOI shipping box under the arm of a courier riding a bicycle",
+"empty cable-stayed bridge deck at blue hour with long cable shadows, nothing written anywhere",
+"low red tail-light glow and one street lamp",
+"serious minimal: one tiny rider crossing a vast empty bridge; compressed telephoto from far away",
+"petrol teal dominant, pearl white supporting, koi vermilion accent on the box"
+],
+[
+"PULSEKOI headphones on the head of a mannequin in a closed tailor's shop window",
+"quiet covered arcade passage at night, nothing written anywhere",
+"warm shop-window light from inside",
+"silly: the mannequin seems to dance alone after closing time; wide-angle with exaggerated perspective",
+"brass amber dominant, deep teal shadow supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI koi mark on one vermilion umbrella in a crowd of black umbrellas",
+"city crossing seen from above in heavy rain at night, nothing written anywhere",
+"street lamps and wet reflections",
+"abstract colour composition: one red circle among many black circles; top-down overhead view",
+"wet asphalt charcoal dominant, pearl white supporting, koi vermilion accent on the umbrella"
+],
+[
+"PULSEKOI over-ear headphones resting on the closed lid of a black grand piano",
+"empty jazz club after closing, chairs on tables",
+"one warm spotlight from above",
+"serious minimal: the last note of the night; macro detail",
+"warm spotlight gold dominant, black lacquer supporting, koi vermilion accent on the earcup logo"
+],
+[
+"PULSEKOI earbud charging case on the shelf of an open fridge door",
+"small apartment kitchen at 2 a.m.",
+"cold fridge light from inside",
+"silly: a midnight raid for cold noodles and music; fisheye POV from inside the fridge",
+"fridge ice blue dominant, pearl white supporting, koi vermilion accent on the case"
+],
+[
+"PULSEKOI headphones hanging from an iron hook on a lighthouse door",
+"rocky coastal lighthouse at blue hour, nothing written anywhere",
+"one warm door lamp under the slow lighthouse beam",
+"serious minimal: the keeper's quiet night shift; compressed telephoto from far away",
+"deep sea teal dominant, pearl white supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI headphone case on a patchwork quilt beside a sleeping cat",
+"attic bedroom on a rainy night, rain on the skylight",
+"one warm bedside lamp at 2700K",
+"cozy: the cat asleep on the headphone cable; top-down flat lay",
+"quilt copper dominant, rain slate supporting, koi vermilion accent on the case"
+],
+[
+"PULSEKOI LED wordmark on a single lit kiosk at the end of a long empty pier",
+"wooden pier over black water at night, nothing else written anywhere",
+"the kiosk's own light and its long reflection",
+"abstract colour composition: one bright rectangle and its mirror on the water; wide-angle with exaggerated perspective",
+"night navy dominant, kiosk amber supporting, koi vermilion accent on the wordmark"
+],
+[
+"PULSEKOI headphones worn by a scarecrow in a rooftop vegetable garden",
+"rooftop garden among plain towers at blue hour, nothing written anywhere",
+"one warm string bulb overhead",
+"silly: the scarecrow listening to the city; worm's-eye low angle looking up",
+"dusk teal dominant, pearl white supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI earbud case on a hotel room-service tray beside a bowl of ramen",
+"high hotel room window over a rainy city, nothing written anywhere",
+"one warm desk lamp at 2700K",
+"cozy: a late check-in dinner with music; top-down flat lay",
+"ramen broth amber dominant, rain slate supporting, koi vermilion accent on the case"
+],
+[
+"PULSEKOI headphones on a lone traveller seen from behind at the end of an empty underground platform",
+"deep underground station with blank tiled walls, nothing written anywhere",
+"cool overhead tube light with a warm train headlight approaching",
+"serious minimal: one figure, one long platform, one light coming; compressed telephoto down the platform",
+"cool tile grey dominant, tunnel teal supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI wordmark on the sliding door of a single vermilion delivery van",
+"empty industrial street at night with plain walls, nothing else written anywhere",
+"one sodium lamp from directly above",
+"abstract colour composition: a cone of amber light, one red van, deep dark around; wide-angle high angle from a rooftop",
+"sodium amber dominant, deep shadow teal supporting, koi vermilion accent on the van door"
+],
+[
+"PULSEKOI travel pouch tucked into the sun visor of a parked night taxi",
+"inside a taxi in heavy rain at night, soft blurred city lights outside, nothing written anywhere",
+"warm dashboard glow against cold rain light",
+"cozy: the driver's quiet break between rides; fisheye close-up from the back seat",
+"wet glass teal dominant, dashboard amber supporting, koi vermilion accent on the pouch"
+],
+[
+"PULSEKOI earcups placed around a round goldfish bowl as if the fish were listening",
+"apartment desk by a rainy window at night",
+"one warm desk lamp from the left",
+"silly: the goldfish gets the good sound; macro detail",
+"lamp honey dominant, window slate supporting, koi vermilion accent on the earcups"
+],
+[
+"PULSEKOI LED wordmark seen only as a reflection in one puddle under a dark overpass",
+"overpass with bare concrete pillars at night, nothing else written anywhere",
+"one lit screen off-frame, visible only in the reflection",
+"abstract colour composition: the logo exists only in the water; top-down view into the puddle",
+"concrete charcoal dominant, pearl white supporting, koi vermilion accent on the reflected wordmark"
+],
+[
+"PULSEKOI headphone case on the seat of the one lit gondola of a stopped Ferris wheel",
+"seaside funfair closed for the night, nothing written anywhere",
+"one warm work lamp inside the gondola",
+"serious minimal: everything still, one gondola glowing high up; compressed telephoto from far away",
+"midnight blue dominant, work-lamp amber supporting, koi vermilion accent on the case"
+],
+[
+"PULSEKOI over-ear headphones on a wool blanket beside a small camping stove",
+"rooftop tent on a car parked at a mountain pass at night, nothing written anywhere",
+"warm stove flame and one small lantern",
+"cozy: tea, stars and one album before sleep; wide-angle with exaggerated perspective",
+"lantern copper dominant, night teal supporting, koi vermilion accent on the headphones"
+],
+[
+"PULSEKOI koi mark on the tail fin of a small vermilion seaplane moored at a wooden dock",
+"still mountain lake at dusk with one warm cabin light, nothing else written anywhere",
+"low last light from behind the hills",
+"abstract colour composition: one red plane and its perfect mirror image; compressed telephoto from far away",
+"dusk peach dominant, lake teal supporting, koi vermilion accent on the tail fin"
+]
+]
+},
+"rw": {
+"motives": [
+"Living room in a cliffside villa with a curved low sand boucle sofa and a round travertine drum table under a board-formed concrete ceiling, facing a wall of sliding glass | unnamed turquoise lagoon inside a ring of coral reef | bright clear morning sun | eye level one-point view, sofa in the foreground, 28 mm",
+"Chalet bedroom with a low pale oak platform bed in white linen and a sheepskin rug beneath a triangular glass gable | unnamed glacier tongue between dark rock peaks | crisp bright morning sun | eye level one-point view from the foot of the bed, 28 mm",
+"Kitchen with a green-veined marble waterfall island and three walnut stools, a steel-framed glass wall open to a kitchen garden | unnamed orchard of blossoming almond trees | soft bright morning daylight | two-point corner view, 24 mm",
+"Spa bathroom carved in pale sandstone with a sunken round bath and a single bonsai pine on a stone ledge before a frameless window | unnamed red canyon with layered rock walls | warm bright late-morning sun | eye level one-point view, 28 mm",
+"Cantilevered infinity pool deck in teak boards with one white daybed and a single frangipani tree | unnamed jungle-covered volcanic island rising from the sea | clear midday sun | eye level two-point view along the pool edge, 24 mm",
+"Overhead drone view of a flat-roofed white-render courtyard house with a square plunge pool and a red clay tennis court framed by cypress rows | unnamed wheat fields in golden summer bands | bright clear midday sun | high aerial view straight down, 35 mm",
+"Double-height villa reading room with a low cognac leather sofa, built-in pale oak shelves of plain books and a rolling ladder before a tall arched window | unnamed river valley with a slow meander and poplars | soft bright morning daylight | eye level one-point view through the room, 24 mm",
+"Mediterranean living room with limewashed walls, a built-in plaster bench sofa with linen cushions and a carved stone arch opening onto a terrace | unnamed rocky cove with clear green water | bright clear afternoon sun | eye level one-point view through the arch, 28 mm",
+"Covered garden loggia with a low rattan sofa set on a stone floor, slender columns framing a lawn with clipped yew topiary | unnamed manor lawn estate with old cedar trees | soft bright morning sun | eye level one-point view between the columns, 28 mm",
+"Beach house dining room with a long bleached oak table, eight woven chairs and a single paper pendant, glass doors fully open | unnamed white sand dunes with sea grass meeting the ocean | bright clear morning sun | eye level one-point view down the table, 28 mm",
+"Ridge-top retreat living room with a long low oatmeal wool sofa and a hidden warm LED line beneath a floating basalt shelf, a glass wall to the open sky | unnamed sea of clouds below a jagged mountain ridge | golden hour, warm 2700K interior glow against the cool sky | eye level one-point view, sofa in the foreground, 28 mm",
+"Lantern-lit courtyard pool in dark green tiles with two teak loungers beneath tall date palms | unnamed palm oasis at the edge of desert dunes | blue hour, warm 2700K lanterns and underwater pool light | eye level two-point view from the pool corner, 24 mm",
+"Treehouse-style bedroom with a low walnut bed in rust linen and a single paper globe lamp, a curved glass wall into the canopy | unnamed tropical rainforest canopy in mist | dusk, warm 2700K lamp against the cool blue forest | eye level two-point corner view, 24 mm",
+"Modernist lake villa of stacked glass volumes and dark timber cantilevered over still water, every room glowing | unnamed lake ringed by dark pine hills | blue hour, warm 2700K glow reflected on the water | eye level from the far shore, 35 mm",
+"Vaulted brick wine-cellar dining room with a long oak table, a few candles lit and an arched glass door open to the vines | unnamed vineyard hills rolling to a far ridge | fading golden hour with candlelight at 2700K | eye level one-point view down the table, 28 mm",
+"Penthouse rooftop lounge with a sunken U-shaped sofa in cream canvas around a lit fire bowl | unnamed harbour city of plain glass towers at sunset | golden hour sunset with the fire glow | eye level one-point view toward the skyline, 28 mm",
+"Alpine chalet living room with a low sheepskin-draped sofa before a round suspended steel fireplace burning, larch walls and a tall window into falling snow | unnamed snowfield with dark spruce forest at night | cozy night, firelight with cool snow light | eye level two-point corner view, 24 mm",
+"Spa bathroom in smoked oak and black basalt with a copper soaking tub, light steam and rain streaming down a full-height window | unnamed bamboo-covered gorge in heavy rain | cozy rainy evening, warm candle and lamp light | eye level one-point view, 28 mm",
+"Window-seat library alcove in a coastal villa with a deep linen window seat, a wool throw and plain oak shelves | unnamed stormy northern sea with breaking waves at night | cozy stormy night, one warm reading lamp | eye level one-point view, 35 mm",
+"Covered timber porch of a forest lodge with two deep lounge chairs under wool blankets and an outdoor fireplace glowing | unnamed birch forest with yellow autumn leaves in drizzle | cozy rainy evening with firelight | eye level two-point view, 24 mm"
+],
+"palettes": [
+"curved-sofa sand dominant, lagoon turquoise supporting, coral accent on one cushion",
+"warm ivory dominant, glacier ice blue supporting, honey accent on the sheepskin",
+"walnut brown dominant, blossom white supporting, almond pink accent on a single branch in a jug",
+"pale sandstone dominant, canyon rust supporting, pine green accent on the bonsai",
+"pool teal dominant, jungle green supporting, frangipani yellow accent on the blossoms",
+"wheat gold dominant, cypress green supporting, clay orange accent on the tennis court",
+"honey oak dominant, poplar green supporting, cognac accent on the sofa",
+"limewash cream dominant, cove green supporting, terracotta accent on a clay pot",
+"soft stone grey dominant, lawn green supporting, white hydrangea accent in a stone urn",
+"driftwood sand dominant, ocean blue supporting, ochre accent on the pendant",
+"oatmeal sand dominant, cloud peach supporting, amber accent on the LED line",
+"dusk navy dominant, warm amber supporting, jade accent in the lit pool",
+"walnut brown dominant, forest teal supporting, rust accent on a folded throw",
+"lake indigo dominant, pine green supporting, amber accent in the windows",
+"brick rust dominant, vine green supporting, candle amber accent on the table",
+"sunset coral dominant, canvas cream supporting, fire orange accent in the bowl",
+"larch honey dominant, snow blue supporting, fire orange accent in the fireplace",
+"basalt charcoal dominant, bamboo green supporting, copper accent on the tub",
+"storm slate dominant, lamp honey supporting, cranberry accent on the throw",
+"wet timber brown dominant, birch gold supporting, fire orange accent in the fireplace"
+],
+"boards": [
+"Living Room Ideas",
+"Hotel Style Bedroom Ideas",
+"Kitchen & Dining Ideas",
+"Spa Bathroom Ideas",
+"Outdoor Living & Pool Terrace Ideas",
+"Luxury Home Decor Ideas",
+"Room Decor Ideas",
+"Interior Styles: Mediterranean, Coastal & Japandi",
+"Outdoor Living & Pool Terrace Ideas",
+"Kitchen & Dining Ideas",
+"Lighting Ideas",
+"Outdoor Living & Pool Terrace Ideas",
+"Hotel Style Bedroom Ideas",
+"Luxury Home Decor Ideas",
+"Kitchen & Dining Ideas",
+"Outdoor Living & Pool Terrace Ideas",
+"Living Room Ideas",
+"Spa Bathroom Ideas",
+"Room Decor Ideas",
+"Outdoor Living & Pool Terrace Ideas"
+],
+"full": [
+[
+"Living Room Ideas",
+"Living room in a cliffside villa with a curved low sand boucle sofa and a round travertine drum table under a board-formed concrete ceiling, facing a wall of sliding glass",
+"unnamed turquoise lagoon inside a ring of coral reef",
+"bright clear morning sun",
+"eye level one-point view, sofa in the foreground, 28 mm",
+"curved-sofa sand dominant, lagoon turquoise supporting, coral accent on one cushion"
+],
+[
+"Hotel Style Bedroom Ideas",
+"Chalet bedroom with a low pale oak platform bed in white linen and a sheepskin rug beneath a triangular glass gable",
+"unnamed glacier tongue between dark rock peaks",
+"crisp bright morning sun",
+"eye level one-point view from the foot of the bed, 28 mm",
+"warm ivory dominant, glacier ice blue supporting, honey accent on the sheepskin"
+],
+[
+"Kitchen & Dining Ideas",
+"Kitchen with a green-veined marble waterfall island and three walnut stools, a steel-framed glass wall open to a kitchen garden",
+"unnamed orchard of blossoming almond trees",
+"soft bright morning daylight",
+"two-point corner view, 24 mm",
+"walnut brown dominant, blossom white supporting, almond pink accent on a single branch in a jug"
+],
+[
+"Spa Bathroom Ideas",
+"Spa bathroom carved in pale sandstone with a sunken round bath and a single bonsai pine on a stone ledge before a frameless window",
+"unnamed red canyon with layered rock walls",
+"warm bright late-morning sun",
+"eye level one-point view, 28 mm",
+"pale sandstone dominant, canyon rust supporting, pine green accent on the bonsai"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Cantilevered infinity pool deck in teak boards with one white daybed and a single frangipani tree",
+"unnamed jungle-covered volcanic island rising from the sea",
+"clear midday sun",
+"eye level two-point view along the pool edge, 24 mm",
+"pool teal dominant, jungle green supporting, frangipani yellow accent on the blossoms"
+],
+[
+"Luxury Home Decor Ideas",
+"Overhead drone view of a flat-roofed white-render courtyard house with a square plunge pool and a red clay tennis court framed by cypress rows",
+"unnamed wheat fields in golden summer bands",
+"bright clear midday sun",
+"high aerial view straight down, 35 mm",
+"wheat gold dominant, cypress green supporting, clay orange accent on the tennis court"
+],
+[
+"Room Decor Ideas",
+"Double-height villa reading room with a low cognac leather sofa, built-in pale oak shelves of plain books and a rolling ladder before a tall arched window",
+"unnamed river valley with a slow meander and poplars",
+"soft bright morning daylight",
+"eye level one-point view through the room, 24 mm",
+"honey oak dominant, poplar green supporting, cognac accent on the sofa"
+],
+[
+"Interior Styles: Mediterranean, Coastal & Japandi",
+"Mediterranean living room with limewashed walls, a built-in plaster bench sofa with linen cushions and a carved stone arch opening onto a terrace",
+"unnamed rocky cove with clear green water",
+"bright clear afternoon sun",
+"eye level one-point view through the arch, 28 mm",
+"limewash cream dominant, cove green supporting, terracotta accent on a clay pot"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Covered garden loggia with a low rattan sofa set on a stone floor, slender columns framing a lawn with clipped yew topiary",
+"unnamed manor lawn estate with old cedar trees",
+"soft bright morning sun",
+"eye level one-point view between the columns, 28 mm",
+"soft stone grey dominant, lawn green supporting, white hydrangea accent in a stone urn"
+],
+[
+"Kitchen & Dining Ideas",
+"Beach house dining room with a long bleached oak table, eight woven chairs and a single paper pendant, glass doors fully open",
+"unnamed white sand dunes with sea grass meeting the ocean",
+"bright clear morning sun",
+"eye level one-point view down the table, 28 mm",
+"driftwood sand dominant, ocean blue supporting, ochre accent on the pendant"
+],
+[
+"Lighting Ideas",
+"Ridge-top retreat living room with a long low oatmeal wool sofa and a hidden warm LED line beneath a floating basalt shelf, a glass wall to the open sky",
+"unnamed sea of clouds below a jagged mountain ridge",
+"golden hour, warm 2700K interior glow against the cool sky",
+"eye level one-point view, sofa in the foreground, 28 mm",
+"oatmeal sand dominant, cloud peach supporting, amber accent on the LED line"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Lantern-lit courtyard pool in dark green tiles with two teak loungers beneath tall date palms",
+"unnamed palm oasis at the edge of desert dunes",
+"blue hour, warm 2700K lanterns and underwater pool light",
+"eye level two-point view from the pool corner, 24 mm",
+"dusk navy dominant, warm amber supporting, jade accent in the lit pool"
+],
+[
+"Hotel Style Bedroom Ideas",
+"Treehouse-style bedroom with a low walnut bed in rust linen and a single paper globe lamp, a curved glass wall into the canopy",
+"unnamed tropical rainforest canopy in mist",
+"dusk, warm 2700K lamp against the cool blue forest",
+"eye level two-point corner view, 24 mm",
+"walnut brown dominant, forest teal supporting, rust accent on a folded throw"
+],
+[
+"Luxury Home Decor Ideas",
+"Modernist lake villa of stacked glass volumes and dark timber cantilevered over still water, every room glowing",
+"unnamed lake ringed by dark pine hills",
+"blue hour, warm 2700K glow reflected on the water",
+"eye level from the far shore, 35 mm",
+"lake indigo dominant, pine green supporting, amber accent in the windows"
+],
+[
+"Kitchen & Dining Ideas",
+"Vaulted brick wine-cellar dining room with a long oak table, a few candles lit and an arched glass door open to the vines",
+"unnamed vineyard hills rolling to a far ridge",
+"fading golden hour with candlelight at 2700K",
+"eye level one-point view down the table, 28 mm",
+"brick rust dominant, vine green supporting, candle amber accent on the table"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Penthouse rooftop lounge with a sunken U-shaped sofa in cream canvas around a lit fire bowl",
+"unnamed harbour city of plain glass towers at sunset",
+"golden hour sunset with the fire glow",
+"eye level one-point view toward the skyline, 28 mm",
+"sunset coral dominant, canvas cream supporting, fire orange accent in the bowl"
+],
+[
+"Living Room Ideas",
+"Alpine chalet living room with a low sheepskin-draped sofa before a round suspended steel fireplace burning, larch walls and a tall window into falling snow",
+"unnamed snowfield with dark spruce forest at night",
+"cozy night, firelight with cool snow light",
+"eye level two-point corner view, 24 mm",
+"larch honey dominant, snow blue supporting, fire orange accent in the fireplace"
+],
+[
+"Spa Bathroom Ideas",
+"Spa bathroom in smoked oak and black basalt with a copper soaking tub, light steam and rain streaming down a full-height window",
+"unnamed bamboo-covered gorge in heavy rain",
+"cozy rainy evening, warm candle and lamp light",
+"eye level one-point view, 28 mm",
+"basalt charcoal dominant, bamboo green supporting, copper accent on the tub"
+],
+[
+"Room Decor Ideas",
+"Window-seat library alcove in a coastal villa with a deep linen window seat, a wool throw and plain oak shelves",
+"unnamed stormy northern sea with breaking waves at night",
+"cozy stormy night, one warm reading lamp",
+"eye level one-point view, 35 mm",
+"storm slate dominant, lamp honey supporting, cranberry accent on the throw"
+],
+[
+"Outdoor Living & Pool Terrace Ideas",
+"Covered timber porch of a forest lodge with two deep lounge chairs under wool blankets and an outdoor fireplace glowing",
+"unnamed birch forest with yellow autumn leaves in drizzle",
+"cozy rainy evening with firelight",
+"eye level two-point view, 24 mm",
+"wet timber brown dominant, birch gold supporting, fire orange accent in the fireplace"
+]
+]
+},
+"qa": {
+"motives": [
+"a domed rotunda reading room seen from a high carrel, one closed plain navy book and a green glass lamp lit, a fictional reader small from behind | invented domed rotunda reading room with a ring of oak carrels | single green-shaded tungsten lamp at 2700K, deep shadows | 35mm from behind at shoulder height",
+"a walnut desk in a glass garden pavilion with one closed plain sage notebook, a brass cup holding two plain unmarked pencils and a small fern | invented glass garden pavilion among rhododendrons | soft cool overcast daylight | 50mm at seated eye level",
+"a long reading table under a coffered plaster ceiling with a row of brass lamps, only the far one lit, plain unlabelled leather spines on the walls | invented collegiate library hall with a coffered ceiling | single tungsten lamp at 2700K, deep shadows | 35mm one-point view down the table",
+"an empty office in pale travertine and walnut with one closed plain cognac folio on a slab desk and a tall window onto a misty river | invented riverside office in a converted stone mill | soft cool morning daylight | 24mm two-point corner view",
+"a pair of worn plain running shoes on the stone step of a sleeping college at dawn, frost on the grass | invented frosted college lawn behind iron railings | soft cool predawn light turning gold | 50mm at low step level",
+"a standing oak desk with one closed plain black notebook, a glass carafe of water and a small brass sand timer beside an open casement onto lavender | invented sunlit cottage study among lavender hills | low golden morning sun from the left | 35mm at standing eye level",
+"a cloistered walk of pale stone arches with one fictional student seen small from behind carrying two plain closed books | invented cloister around a square college lawn | low golden autumn sun casting arch shadows | 85mm compressed telephoto along the cloister",
+"an empty glass meeting room on a high floor with one long pale oak table, two cream chairs pulled out and a single orchid | invented sky office above a sea of morning fog | low golden sunrise across the table | 24mm one-point view",
+"a woven willow picnic hamper on a wool blanket beside a wooden croquet set on a country house lawn | invented manor lawn with clipped yew hedges and a stone terrace | soft cool overcast daylight | 50mm at low eye level",
+"a single stone sundial with a completely blank face and no numerals on a terrace above a valley at sunrise, no people | invented hilltop terrace garden above a misty valley | low golden sunrise from behind | 85mm telephoto at eye level",
+"a narrow wooden boardwalk crossing a vast wetland toward a single lone pine on a rise, no people | invented coastal wetland at first light | low golden sunrise mist | 85mm telephoto from the boardwalk",
+"a breakfast tray on a crisp white bed in a cliff hotel suite with a silver coffee pot and one croissant, glass doors open to the sea | invented cliff hotel suite above a calm sea | soft cool morning light | 50mm at bed level",
+"a red-brick country manor reflected in a long rectangular canal pond, its windows lit | invented country estate with a formal water garden | blue hour with warm window glow | 35mm low over the water",
+"the folded-down airstair of a small plain white private jet with no markings on an empty rain-wet apron | invented small regional airfield at dusk with distant hills | golden hour with warm cabin glow | 35mm low from the apron",
+"a narrow stair between floor-to-ceiling oak shelves of plain unlabelled spines, one iron lantern lit, a fictional student small from behind on the steps | invented attic library under timber rafters | single tungsten lantern at 2700K, deep shadows | 24mm looking up the stair",
+"a lone climber's tent pitched on a high saddle below a snow peak at dawn, no people | invented alpine saddle above a cloud sea | low golden sunrise on the peak | 85mm telephoto",
+"a hunting-lodge tack room with leather saddles on wooden racks, a brass lantern and a folded wool blanket | invented hunting lodge tack room | soft cool window light | 35mm two-point view",
+"a top-floor corner office at night with a long dark walnut desk, one brass lamp lit and the city as a field of distant plain lights through floor-to-ceiling glass | invented night tower office above a river of lights | single tungsten lamp at 2700K against the cool night | 24mm two-point corner view",
+"a fictional student seen from behind climbing a long stone stair toward a lit library entrance at dusk, a canvas satchel on the shoulder | invented hillside university with a long stone stair | blue hour with warm doorway glow | 50mm from below",
+"a desk in a lighthouse keeper's room with one closed plain oxblood notebook, a brass lamp and a round window onto the sea | invented lighthouse keeper's study | golden hour sun through the round window | 35mm at seated eye level"
+],
+"palettes": [
+"mahogany brown dominant, dome slate supporting, green glass accent on the lamp",
+"fern green dominant, glass grey supporting, brass accent on the pencil cup",
+"oxblood red dominant, plaster ivory supporting, brass accent on the lit lamp",
+"river slate dominant, travertine cream supporting, cognac accent on the folio",
+"frost blue dominant, college stone honey supporting, ember orange accent on the shoe laces",
+"honey stone dominant, lavender grey supporting, amber accent on the sand timer",
+"limestone gold dominant, cloister shadow blue supporting, bright lawn green accent in the courtyard",
+"sunrise gold dominant, fog grey supporting, magenta accent on the orchid",
+"lawn green dominant, wool cream supporting, croquet red accent on one ball",
+"valley mist slate dominant, dawn gold supporting, bronze accent on the gnomon",
+"wetland ochre dominant, sky slate supporting, pine green accent on the tree",
+"sea blue dominant, linen cream supporting, apricot accent on the croissant",
+"canal pond navy dominant, brick red supporting, amber accent in the windows",
+"wet apron charcoal dominant, sunset amber supporting, cream accent in the cabin door",
+"rafter brown dominant, shadow navy supporting, brass accent on the lantern",
+"alpenglow peach dominant, rock slate supporting, red accent on the tent",
+"saddle brown dominant, window grey supporting, brass accent on the lantern",
+"night navy dominant, walnut brown supporting, brass accent on the lamp",
+"stair stone grey dominant, dusk blue supporting, amber accent in the doorway",
+"whitewash cream dominant, sea teal supporting, oxblood red accent on the notebook"
+],
+"boards": [
+"Academic Weapon",
+"Aesthetic Study Spaces & Desk Setup",
+"Dark Academia & Library Aesthetic",
+"Executive Office & Workspace Aesthetic",
+"Study Motivation & Discipline",
+"Productivity, Routines & Deep Work",
+"University & Campus Aesthetic",
+"Career Success & Business Aesthetic",
+"Old Money Aesthetic",
+"Money Mindset & Wealth Quotes",
+"Vision Board & Goal Setting",
+"Luxury Lifestyle Aesthetic",
+"Dream House & Estate Aesthetic",
+"Private Jet, Yacht & Supercar Aesthetic",
+"Dark Academia & Library Aesthetic",
+"Success Mindset & Motivation Quotes",
+"Old Money Aesthetic",
+"Executive Office & Workspace Aesthetic",
+"Academic Weapon",
+"Aesthetic Study Spaces & Desk Setup"
+],
+"full": [
+[
+"Academic Weapon",
+"a domed rotunda reading room seen from a high carrel, one closed plain navy book and a green glass lamp lit, a fictional reader small from behind",
+"invented domed rotunda reading room with a ring of oak carrels",
+"single green-shaded tungsten lamp at 2700K, deep shadows",
+"35mm from behind at shoulder height",
+"mahogany brown dominant, dome slate supporting, green glass accent on the lamp"
+],
+[
+"Aesthetic Study Spaces & Desk Setup",
+"a walnut desk in a glass garden pavilion with one closed plain sage notebook, a brass cup holding two plain unmarked pencils and a small fern",
+"invented glass garden pavilion among rhododendrons",
+"soft cool overcast daylight",
+"50mm at seated eye level",
+"fern green dominant, glass grey supporting, brass accent on the pencil cup"
+],
+[
+"Dark Academia & Library Aesthetic",
+"a long reading table under a coffered plaster ceiling with a row of brass lamps, only the far one lit, plain unlabelled leather spines on the walls",
+"invented collegiate library hall with a coffered ceiling",
+"single tungsten lamp at 2700K, deep shadows",
+"35mm one-point view down the table",
+"oxblood red dominant, plaster ivory supporting, brass accent on the lit lamp"
+],
+[
+"Executive Office & Workspace Aesthetic",
+"an empty office in pale travertine and walnut with one closed plain cognac folio on a slab desk and a tall window onto a misty river",
+"invented riverside office in a converted stone mill",
+"soft cool morning daylight",
+"24mm two-point corner view",
+"river slate dominant, travertine cream supporting, cognac accent on the folio"
+],
+[
+"Study Motivation & Discipline",
+"a pair of worn plain running shoes on the stone step of a sleeping college at dawn, frost on the grass",
+"invented frosted college lawn behind iron railings",
+"soft cool predawn light turning gold",
+"50mm at low step level",
+"frost blue dominant, college stone honey supporting, ember orange accent on the shoe laces"
+],
+[
+"Productivity, Routines & Deep Work",
+"a standing oak desk with one closed plain black notebook, a glass carafe of water and a small brass sand timer beside an open casement onto lavender",
+"invented sunlit cottage study among lavender hills",
+"low golden morning sun from the left",
+"35mm at standing eye level",
+"honey stone dominant, lavender grey supporting, amber accent on the sand timer"
+],
+[
+"University & Campus Aesthetic",
+"a cloistered walk of pale stone arches with one fictional student seen small from behind carrying two plain closed books",
+"invented cloister around a square college lawn",
+"low golden autumn sun casting arch shadows",
+"85mm compressed telephoto along the cloister",
+"limestone gold dominant, cloister shadow blue supporting, bright lawn green accent in the courtyard"
+],
+[
+"Career Success & Business Aesthetic",
+"an empty glass meeting room on a high floor with one long pale oak table, two cream chairs pulled out and a single orchid",
+"invented sky office above a sea of morning fog",
+"low golden sunrise across the table",
+"24mm one-point view",
+"sunrise gold dominant, fog grey supporting, magenta accent on the orchid"
+],
+[
+"Old Money Aesthetic",
+"a woven willow picnic hamper on a wool blanket beside a wooden croquet set on a country house lawn",
+"invented manor lawn with clipped yew hedges and a stone terrace",
+"soft cool overcast daylight",
+"50mm at low eye level",
+"lawn green dominant, wool cream supporting, croquet red accent on one ball"
+],
+[
+"Money Mindset & Wealth Quotes",
+"a single stone sundial with a completely blank face and no numerals on a terrace above a valley at sunrise, no people",
+"invented hilltop terrace garden above a misty valley",
+"low golden sunrise from behind",
+"85mm telephoto at eye level",
+"valley mist slate dominant, dawn gold supporting, bronze accent on the gnomon"
+],
+[
+"Vision Board & Goal Setting",
+"a narrow wooden boardwalk crossing a vast wetland toward a single lone pine on a rise, no people",
+"invented coastal wetland at first light",
+"low golden sunrise mist",
+"85mm telephoto from the boardwalk",
+"wetland ochre dominant, sky slate supporting, pine green accent on the tree"
+],
+[
+"Luxury Lifestyle Aesthetic",
+"a breakfast tray on a crisp white bed in a cliff hotel suite with a silver coffee pot and one croissant, glass doors open to the sea",
+"invented cliff hotel suite above a calm sea",
+"soft cool morning light",
+"50mm at bed level",
+"sea blue dominant, linen cream supporting, apricot accent on the croissant"
+],
+[
+"Dream House & Estate Aesthetic",
+"a red-brick country manor reflected in a long rectangular canal pond, its windows lit",
+"invented country estate with a formal water garden",
+"blue hour with warm window glow",
+"35mm low over the water",
+"canal pond navy dominant, brick red supporting, amber accent in the windows"
+],
+[
+"Private Jet, Yacht & Supercar Aesthetic",
+"the folded-down airstair of a small plain white private jet with no markings on an empty rain-wet apron",
+"invented small regional airfield at dusk with distant hills",
+"golden hour with warm cabin glow",
+"35mm low from the apron",
+"wet apron charcoal dominant, sunset amber supporting, cream accent in the cabin door"
+],
+[
+"Dark Academia & Library Aesthetic",
+"a narrow stair between floor-to-ceiling oak shelves of plain unlabelled spines, one iron lantern lit, a fictional student small from behind on the steps",
+"invented attic library under timber rafters",
+"single tungsten lantern at 2700K, deep shadows",
+"24mm looking up the stair",
+"rafter brown dominant, shadow navy supporting, brass accent on the lantern"
+],
+[
+"Success Mindset & Motivation Quotes",
+"a lone climber's tent pitched on a high saddle below a snow peak at dawn, no people",
+"invented alpine saddle above a cloud sea",
+"low golden sunrise on the peak",
+"85mm telephoto",
+"alpenglow peach dominant, rock slate supporting, red accent on the tent"
+],
+[
+"Old Money Aesthetic",
+"a hunting-lodge tack room with leather saddles on wooden racks, a brass lantern and a folded wool blanket",
+"invented hunting lodge tack room",
+"soft cool window light",
+"35mm two-point view",
+"saddle brown dominant, window grey supporting, brass accent on the lantern"
+],
+[
+"Executive Office & Workspace Aesthetic",
+"a top-floor corner office at night with a long dark walnut desk, one brass lamp lit and the city as a field of distant plain lights through floor-to-ceiling glass",
+"invented night tower office above a river of lights",
+"single tungsten lamp at 2700K against the cool night",
+"24mm two-point corner view",
+"night navy dominant, walnut brown supporting, brass accent on the lamp"
+],
+[
+"Academic Weapon",
+"a fictional student seen from behind climbing a long stone stair toward a lit library entrance at dusk, a canvas satchel on the shoulder",
+"invented hillside university with a long stone stair",
+"blue hour with warm doorway glow",
+"50mm from below",
+"stair stone grey dominant, dusk blue supporting, amber accent in the doorway"
+],
+[
+"Aesthetic Study Spaces & Desk Setup",
+"a desk in a lighthouse keeper's room with one closed plain oxblood notebook, a brass lamp and a round window onto the sea",
+"invented lighthouse keeper's study",
+"golden hour sun through the round window",
+"35mm at seated eye level",
+"whitewash cream dominant, sea teal supporting, oxblood red accent on the notebook"
+]
+]
+}
+}
